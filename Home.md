@@ -1,8 +1,8 @@
-Welcome to the EndeavorNote wiki!
+Welcome to the AlexiNote wiki!
 
-# EndeavorNote Design Documents
+# AlexiNote Design Documents
 
-[EndeavorNote Live]() - coming soon!
+[AlexiNote Live]() - coming soon!
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
