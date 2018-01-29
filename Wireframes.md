@@ -1,7 +1,7 @@
 # Wireframes
 
 ## Splash Page
-![Splash page](AlexiNote/wireframes/AlexiNote_Splash_Page_012817.png)
+![Splash page](https://github.com/alexinachong/AlexiNote/wireframes/AlexiNote_Splash_Page_012817.png)
 
 ## Notes Page
 ![Notes page](https://github.com/alexinachong/AlexiNote/wireframes/AlexiNote_Notes_Page_012817.png)
