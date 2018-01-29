@@ -1,10 +1,10 @@
 # Wireframes
 
 ## Splash Page
-![Splash page](https://github.com/alexinachong/AlexiNote/wireframes/AlexiNote - Splash Page 012817 - Page 1.png)
+![Splash page](https://github.com/alexinachong/AlexiNote/wireframes/AlexiNote_Splash_Page_012817.png)
 
 ## Notes Page
-![Notes page](https://github.com/alexinachong/AlexiNote/wireframes/AlexiNote - Notes Page 012817 - Page 1.png)
+![Notes page](https://github.com/alexinachong/AlexiNote/wireframes/AlexiNote_Notes_Page_012817.png)
 
 ## Tags Pop Out
-![Tags Pop Out](https://github.com/alexinachong/AlexiNote/wireframes/AlexiNote - Tags Popout 012817 - Page 1.png)
+![Tags Pop Out](https://github.com/alexinachong/AlexiNote/wireframes/AlexiNote_Tags_Popout_012817.png)
