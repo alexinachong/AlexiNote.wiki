@@ -15,11 +15,9 @@
 | --------------- | ----------- | ------------------------------ |
 | id              | integer     | not null, primary key          |
 | title           | string      | not null                       |
-| owner_id        | integer     | not null, indexed, foreign key |
+| user_id         | integer     | not null, indexed, foreign key |
 | created_at      | datetime    | not null                       |
 | updated_at      | datetime    | not null                       |
-
-+ `owner_id` references `users`
 
 ## `notes`
 | column name     | data type   | details                        |
@@ -42,5 +40,4 @@
 | created_at      | datetime    | not null                       |
 | updated_at      | datetime    | not null                       |
 
-+ `author_id` references `users`
 + `note_id` references `notes`
