@@ -1,4 +1,53 @@
 # Sample State
+
+## Version 2 (02/02/2018):
+```
+{
+  entities: {
+    notebooks: {
+      1: {
+        id: 1,
+        notebook_title: "Rails Notes",
+        author_id: 11,
+        note_ids: [1, 2, 3]
+      }
+    },
+    notes: {
+      1: {
+        id: 1,
+        note_title: "W4D5 Lecture",
+        body: "Know authentication for assessment.",
+        tag_ids: [1, 2]
+      }
+    },
+    tags: {
+      1: {
+        id: 1, 
+        tag: "app academy"
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "journalista"
+      },
+    },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    note_form: ["Note cannot be blank"],
+  },
+  session: {
+    id: 57,
+    username: "go_bears"
+  }
+}
+```
+
+## Version 1 (01/24/2018):
 ```
 {
   entities: {
