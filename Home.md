@@ -2,7 +2,7 @@ Welcome to the AlexiNote wiki!
 
 # AlexiNote Design Documents
 
-[AlexiNote Live](alexinote.herokuapp.com)
+[AlexiNote Live](https://alexinote.herokuapp.com/)
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
